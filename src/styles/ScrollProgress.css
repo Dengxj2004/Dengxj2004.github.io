@@ -1,0 +1,22 @@
+.scroll-progress-container {
+    position: fixed;
+    top: 70px;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: rgba(255, 255, 255, 0.1);
+    z-index: 999;
+}
+
+.scroll-progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #4a90e2, #667eea);
+    transition: width 0.1s ease-out;
+    box-shadow: 0 0 10px rgba(74, 144, 226, 0.5);
+}
+
+@media (max-width: 768px) {
+    .scroll-progress-container {
+        top: 60px;
+    }
+}

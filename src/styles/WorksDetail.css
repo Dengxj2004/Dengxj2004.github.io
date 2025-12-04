@@ -1,0 +1,84 @@
+.works-detail-section {
+    height: 100vh;
+    overflow-y: auto;
+    background: var(--bg-secondary);
+    padding: 110px 20px 40px;
+    color: var(--text-primary);
+    box-sizing: border-box;
+}
+
+.detail-header {
+    max-width: 800px;
+    margin: 0 auto 40px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.back-btn {
+    background: none;
+    border: none;
+    color: var(--text-primary);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.1rem;
+    padding: 10px;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+.back-btn:hover {
+    background: var(--bg-card);
+}
+
+.papers-list {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-bottom: 40px;
+}
+
+.paper-item {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    background: var(--bg-card);
+    border-radius: 8px;
+    border-left: 3px solid var(--accent-blue);
+}
+
+.paper-year {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--text-muted);
+    min-width: 60px;
+}
+
+.paper-content {
+    flex: 1;
+}
+
+.paper-citation {
+    font-family: 'Georgia', serif;
+    line-height: 1.6;
+    margin: 0 0 10px 0;
+    color: var(--text-secondary);
+}
+
+.paper-tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.mini-tag {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    background: var(--bg-secondary);
+    padding: 2px 6px;
+    border-radius: 4px;
+}

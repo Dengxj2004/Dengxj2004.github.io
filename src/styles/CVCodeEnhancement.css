@@ -1,0 +1,17 @@
+.cv-inline-code {
+    background: var(--bg-secondary);
+    color: #667eea;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    font-size: 0.9em;
+    transition: all 0.3s ease;
+    cursor: default;
+    border: 1px solid transparent;
+}
+
+.cv-inline-code:hover {
+    border-color: #667eea;
+    box-shadow: 0 0 12px rgba(102, 126, 234, 0.3);
+    transform: scale(1.05);
+}
