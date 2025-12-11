@@ -3,6 +3,7 @@
 ## 项目概述
 
 现代化的个人作品集网站，采用React + TypeScript + Framer Motion构建。支持深色/浅色主题切换，具备完整的导航系统、动态动画效果和响应式设计。
+请访问https://dengxj2004.github.io/
 
 ## ✨ 核心功能
 
